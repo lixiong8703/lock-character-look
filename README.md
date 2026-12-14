@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/lixiong8703/lock-character-look/rank.svg)](https://make.fun/c/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
 [![reward](https://make.fun/badge/u-jackxyz72-lock-the-character-lock-the-look-5384e976/lixiong8703/lock-character-look/reward.svg)](https://make.fun/c/u-jackxyz72-lock-the-character-lock-the-look-5384e976)
 
-A small program that writes a reusable AI-video formula (993 characters)
+A small program that writes a reusable AI-video formula (999 characters)
 for a short animated story — one original character, Milo, kept
 recognizable with a constant voice at high quality, episode after
 episode. Reuse it verbatim; swap only the ACTION slot.
@@ -20,9 +20,10 @@ episode. Reuse it verbatim; swap only the ACTION slot.
   150wpm) or one clone; lines of at most 12 words with marked pauses,
   voice recorded first, lip-sync visemes on stressed syllables,
   ambience at -24dB, music ducked, SFX on the action.
-- **Finish** — generate 720p, upscale 2x, interpolate to 24fps, repair
+- **Finish** — generate 720x1280, upscale 1.5x to 1080x1920, interpolate
+  to 24fps, repair
   flicker/artifacts/drift (inpaint face/hands), grade to palette, and
-  export 1080x1920 H.264 CRF16 at -14 LUFS.
+  export H.264 CRF16 at -14 LUFS.
 - **Reusable clarity** — a fill-in shot template (CHARACTER / ACTION /
   CAMERA / LIGHT / STYLE / NEGATIVE slots with defaults) and a FIX
   checklist mapping each failure mode to its remedy.

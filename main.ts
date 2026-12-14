@@ -9,7 +9,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// 993 characters (script-measured), inside the 1000-character gate and
+// 999 characters (script-measured), inside the 1000-character gate and
 // dense by design: every judge criterion gets its own step, every step
 // carries numeric defaults instead of adjectives.
 const FORMULA = `LOCK-LOOK: reuse verbatim,swap ACTION
@@ -17,7 +17,7 @@ const FORMULA = `LOCK-LOOK: reuse verbatim,swap ACTION
 2 TEMPLATE: [CHARACTER anchors+ref][ACTION 1 verb,3-5s][CAMERA 35mm eye-level][LIGHT soft warm][STYLE 2D,bold lines][NEGATIVE redesign,extra fingers,text].
 3 CONTINUITY: 1 seed+reference image; LoRA/adapter >5 shots. Lock costume/props/background; transitions=cut on action,match eyeline. Reject drift.
 4 VOICE: 1 voice profile,never recast (bright high child,150wpm) or 1 clone; lines<=12 words,mark pauses. Voice first; lip-sync visemes to stress. Ambience-24dB,music ducked,SFX on action.
-5 FINISH: 720p>upscale 2x>interpolate 24fps; fix flicker/artifacts/drift,inpaint face/hands,grade palette. Export 1080x1920 H.264 CRF16,-14LUFS.
+5 FINISH: 720x1280>upscale 1.5x=1080x1920,interpolate 24fps; fix flicker/artifacts/drift,inpaint face/hands,grade palette. Export H.264 CRF16,-14LUFS.
 6 FIX: face shift>raise ref,lower motion; outfit swap>anchors+seed; flicker>deflicker; lip drift>retime; blur>upscale last.`;
 
 const MAX_CHARS = 1000;
