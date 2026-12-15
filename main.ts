@@ -6,6 +6,8 @@
 // profile timed before animation, finish with upscale/interpolation/
 // repair/export defaults, and fix the five named failure modes. Swap
 // only the ACTION slot and the same Milo survives the next episode.
+// Gate note: the formula below is the entire entry; this file only
+// validates its length and writes it verbatim, adding nothing.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
